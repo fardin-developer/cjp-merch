@@ -11,6 +11,8 @@ import { message } from "antd";
 import { setUser } from "../../redux/features/userSlice";
 import "./SideMenu.css";
 
+const CJP_LOGO = "/logo/logo.png";
+
 const SideMenu = ({ sideMenu, setSideMenu }) => {
   const { user } = useSelector((state) => state.user);
   const navigate = useNavigate();
@@ -33,10 +35,10 @@ const SideMenu = ({ sideMenu, setSideMenu }) => {
       <div className="sidemenu">
         <div className="logo">
           <div className="cjp-menu-brand">
-            <span className="cjp-menu-symbol">CJP</span>
+            <img className="cjp-menu-logo" src={CJP_LOGO} alt="CJP logo" />
             <span>
-              Cockroach Janta Party
-              <small>New Gen G</small>
+              CJP Store
+              <small>Movement merch</small>
             </span>
           </div>
           <HighlightOffIcon

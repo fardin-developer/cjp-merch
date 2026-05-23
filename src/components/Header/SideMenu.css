@@ -68,20 +68,12 @@
   min-width: 0;
 }
 
-.cjp-menu-symbol {
-  align-items: center;
-  background: linear-gradient(180deg, #f06718 0 50%, #175b2c 50% 100%);
-  border: 2px solid #fff8ec;
+.sidemenu-container .logo .cjp-menu-logo {
   border-radius: 50%;
-  box-shadow: 0 4px 12px rgba(83, 47, 22, 0.18);
-  color: #fff;
-  display: inline-flex;
   flex-shrink: 0;
-  font-size: 14px;
-  font-weight: 1000;
-  height: 44px;
-  justify-content: center;
-  width: 44px;
+  height: 38px;
+  object-fit: contain;
+  width: 38px;
 }
 
 .cjp-menu-brand span:last-child {

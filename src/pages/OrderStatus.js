@@ -159,7 +159,7 @@ const OrderStatus = () => {
       return;
     }
 
-    const API_BASE_URL = 'https://api.blooomme.com/api/v1';
+    const API_BASE_URL = 'https://api.merch.joincjp.in/api/v1';
     const finalUrl = `${API_BASE_URL}/order/download/${token}`;
 
     try {

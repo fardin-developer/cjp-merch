@@ -4,6 +4,8 @@ import { useSelector } from "react-redux";
 import IMAGES from "../../img/image";
 import "../Footer/Footer.css";
 
+const CJP_LOGO = "/logo/logo.png";
+
 const Footer = () => {
   const { user } = useSelector((state) => state.user);
 
@@ -28,15 +30,15 @@ const Footer = () => {
             <div className="footer-brand">
               <div className="footer-logo">
                 <div className="cjp-footer-brandmark">
-                  <span className="cjp-footer-symbol">CJP</span>
+                  <img className="cjp-footer-logo-img" src={CJP_LOGO} alt="CJP logo" />
                   <span>
-                    Cockroach Janta Party
-                    <small>New Gen G Movement</small>
+                    CJP Store
+                    <small>Movement merch</small>
                   </span>
                 </div>
               </div>
               <p className="footer-tagline">
-                Movement t-shirts built around unity, resilience, and progress.
+                CJP movement merchandise.
               </p>
 
               {/* Social Media */}
@@ -52,7 +54,7 @@ const Footer = () => {
                   <Link target="_blank" to="https://wa.me/919365498671" className="social-link">
                     <img src={IMAGES.whatsapp} alt="WhatsApp" />
                   </Link>
-                  <Link target="_blank" to="mailto:fardinbusinessofficial@gmail.com" className="social-link">
+                  <Link target="_blank" to="mailto:hello@merch.joincjp.in" className="social-link">
                     <img src={IMAGES.gmail} alt="Email" />
                   </Link>
                 </div>
@@ -116,7 +118,7 @@ const Footer = () => {
           {/* Copyright */}
           <div className="footer-bottom">
             <p className="footer-copyright">
-              © {new Date().getFullYear()} Cockroach Janta Party. All Rights Reserved.
+              © {new Date().getFullYear()} CJP Store. All Rights Reserved.
             </p>
           </div>
         </div>

@@ -1,10 +1,7 @@
 import React from "react";
 import { Button } from "antd";
 import CampaignIcon from "@mui/icons-material/Campaign";
-import GroupsIcon from "@mui/icons-material/Groups";
-import ShieldIcon from "@mui/icons-material/Shield";
 import ShoppingBagIcon from "@mui/icons-material/ShoppingBag";
-import TrendingUpIcon from "@mui/icons-material/TrendingUp";
 import "./CJPHero.css";
 
 const CJPHero = () => {
@@ -22,38 +19,22 @@ const CJPHero = () => {
         <div className="hero-content">
           <div className="cjp-brand-chip">
             <span className="brand-dot" />
-            CJP New Gen G Movement
+            CJP Movement Merch
           </div>
 
           <div className="hero-tagline">
-            <span className="tagline-text">COCKROACH JANTA PARTY</span>
-            <span className="movement-text">Official movement merch</span>
+            <span className="tagline-text">CJP STORE</span>
+            <span className="movement-text">T-shirts and merch</span>
           </div>
 
-          <h1 className="hero-title">Stronger, Together.</h1>
+          <h1 className="hero-title">CJP Merchandise</h1>
           <h2 className="hero-subtitle">
-            <span className="strong-text">Wear the new generation.</span>
+            <span className="strong-text">Movement merch, ready to wear.</span>
           </h2>
 
           <p className="hero-description">
-            Statement t-shirts for the CJP New Gen G Movement, built around unity,
-            resilience, and progress.
+            Shop CJP t-shirts and supporter gear.
           </p>
-
-          <div className="hero-values">
-            <div className="value-card">
-              <GroupsIcon className="value-icon" />
-              <span className="value-name">UNITY</span>
-            </div>
-            <div className="value-card">
-              <ShieldIcon className="value-icon" />
-              <span className="value-name">RESILIENCE</span>
-            </div>
-            <div className="value-card">
-              <TrendingUpIcon className="value-icon" />
-              <span className="value-name">PROGRESS</span>
-            </div>
-          </div>
 
           <div className="hero-cta">
             <Button
@@ -63,11 +44,11 @@ const CJPHero = () => {
               onClick={handleShopNow}
             >
               <ShoppingBagIcon sx={{ fontSize: 18 }} />
-              SHOP T-SHIRTS
+              SHOP MERCH
             </Button>
             <Button size="large" className="cjp-button-secondary" onClick={handleJoinMovement}>
               <CampaignIcon sx={{ fontSize: 18 }} />
-              JOIN THE MOVEMENT
+              JOIN MOVEMENT
             </Button>
           </div>
         </div>
@@ -88,28 +69,6 @@ const CJPHero = () => {
         </div>
       </div>
 
-      <div className="movement-info">
-        <div className="info-card">
-          <h3>BE HEARD</h3>
-          <p>Bold apparel for people who want the movement to be visible.</p>
-        </div>
-        <div className="info-card">
-          <h3>BE UNITED</h3>
-          <p>Clean t-shirt drops designed around CJP colors and symbols.</p>
-        </div>
-        <div className="info-card">
-          <h3>BE THE CHANGE</h3>
-          <p>Shop the collection and carry the message into the street.</p>
-        </div>
-      </div>
-
-      <div className="membership-banner">
-        <h2>ONE MOVEMENT. ONE VOICE.</h2>
-        <p>New Gen G t-shirts made for CJP supporters.</p>
-        <Button type="primary" size="large" className="membership-btn" onClick={handleShopNow}>
-          SHOP NOW
-        </Button>
-      </div>
     </div>
   );
 };

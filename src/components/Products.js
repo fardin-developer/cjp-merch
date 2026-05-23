@@ -51,7 +51,7 @@ const Products = () => {
           <StorefrontIcon className="ecom-title-icon" />
           <h2 className="ecom-title">CJP T-Shirt Collection</h2>
         </div>
-        <p className="ecom-subtitle">New Gen G movement apparel, ready to wear.</p>
+        <p className="ecom-subtitle">CJP movement merch, ready to wear.</p>
         <div className="ecom-divider" />
       </div>
 

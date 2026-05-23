@@ -11,9 +11,9 @@ const About = () => {
         </h4>
       </div>
       <div className="terms-container">
-        <h5 className="mt-4">Welcome to blooomme!</h5>
+        <h5 className="mt-4">Welcome to CJP Store!</h5>
         <p>
-          Operated by <b>ONESTEPLINK (OPC) PVT LTD</b>, we are dedicated to bringing you the best products and services through our online platform <b>store.paymaxx.in</b>.
+          Operated by <b>ONESTEPLINK (OPC) PVT LTD</b>, this CJP merchandise store offers t-shirts and supporter gear at <b>merch.joincjp.in</b>.
         </p>
 
         <h5 className="mt-5">Our Details</h5>
@@ -24,7 +24,7 @@ const About = () => {
 
         <h5 className="mt-5">Our Mission</h5>
         <p>
-          To provide high-quality and reliable services to our customers, ensuring a seamless and secure shopping experience on our platform. We aim to continually evolve and adapt to our customers' needs, delivering value through our extensive range of products.
+          To provide good-quality CJP merchandise with a simple, secure, and reliable shopping experience.
         </p>
 
         <h5 className="mt-5">Why Choose Us?</h5>

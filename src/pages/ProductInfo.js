@@ -315,9 +315,9 @@ const ProductInfo = () => {
                 <span className="pi-care-icon">CJP</span>
               </div>
               <div className="pi-care-text">
-                <h3 className="pi-care-title">Movement-Ready Apparel</h3>
+                <h3 className="pi-care-title">CJP Movement Merch</h3>
                 <p className="pi-care-desc">
-                  Built for supporters who want comfort, identity, and a bold CJP look.
+                  Comfortable CJP apparel for everyday wear.
                 </p>
               </div>
             </div>

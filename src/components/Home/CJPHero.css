@@ -449,7 +449,7 @@
   }
 
   .hero-visual {
-    min-height: 300px;
+    display: none;
   }
 
   .movement-emblem {

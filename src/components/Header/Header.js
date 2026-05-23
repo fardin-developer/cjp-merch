@@ -13,6 +13,8 @@ import "tippy.js/themes/light.css";
 import "./Header.css";
 import IMAGES from "../../img/image.js";
 
+const CJP_LOGO = "/logo/logo.png";
+
 const Header = () => {
   const { user } = useSelector((state) => state.user);
   const { balance } = useAuth();
@@ -58,10 +60,10 @@ const Header = () => {
             <MenuIcon className="icon" />
           </div>
           <div className="logo cjp-nav-brand header-center" onClick={() => navigate("/")}>
-            <span className="cjp-nav-symbol">CJP</span>
+            <img className="cjp-nav-logo" src={CJP_LOGO} alt="CJP logo" />
             <span className="cjp-nav-text">
-              Cockroach Janta Party
-              <small>New Gen G</small>
+              CJP Store
+              <small>Movement merch</small>
             </span>
           </div>
           <div className="action-btns header-right">
@@ -116,10 +118,10 @@ const Header = () => {
           <MenuIcon className="icon" />
         </div>
         <div className="logo cjp-nav-brand mobile-header-center" onClick={() => navigate("/")}>
-          <span className="cjp-nav-symbol">CJP</span>
+          <img className="cjp-nav-logo" src={CJP_LOGO} alt="CJP logo" />
           <span className="cjp-nav-text">
-            Cockroach Janta Party
-            <small>New Gen G</small>
+            CJP Store
+            <small>Movement merch</small>
           </span>
         </div>
         <div className="mobile-header-right">

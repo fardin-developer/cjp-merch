@@ -13,7 +13,7 @@ const TermsAndConditions = () => {
       <div className="terms-container">
         <p>
           Please read the following terms and conditions carefully before using
-          our website (<b>store.paymaxx.in</b>) and services provided by <b>ONESTEPLINK (OPC) PVT LTD</b>.
+          our website (<b>merch.joincjp.in</b>) and services provided by <b>ONESTEPLINK (OPC) PVT LTD</b>.
         </p>
         <p>
           Registered Office: Palash Basti, House No451, Palash Basti Road, barsala, Bogipukhuri, Sonitpur, Alisinga, Assam, India, 784112.

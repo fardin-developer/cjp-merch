@@ -1,6 +1,6 @@
 const website = {
-  link: "https://www.blooomme.com",
-  name: "Blooomme",
+  link: "https://merch.joincjp.in",
+  name: "CJP Store",
   instagram: "",
   facebook: "",
   whatsapp: "",

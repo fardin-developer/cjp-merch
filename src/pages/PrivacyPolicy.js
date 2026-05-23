@@ -15,7 +15,7 @@ const PrivacyPolicy = () => {
         <p>Last updated: {new Date().toLocaleDateString("en-GB")}</p>
         <p>
           This Privacy Policy outlines how <b>ONESTEPLINK (OPC) PVT LTD</b>
-          (operating as <b>blooomme</b> at <b>store.paymaxx.in</b>) collects, uses,
+          (operating as <b>CJP Store</b> at <b>merch.joincjp.in</b>) collects, uses,
           and protects your information when you use our website.
         </p>
         <p>

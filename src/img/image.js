@@ -7,7 +7,7 @@ const IMAGES = {
   ycoin: require("../img/ecoin.png"),
   coin: require("../img/coin.png"),
   wallet: require("../img/wallet.png"),
-  logo: require("../img/logo.webp"),
+  logo: "/logo/logo.png",
   support: require("../img/support.png"),
   upis: require("../img/upis.png"),
   // socials

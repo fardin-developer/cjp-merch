@@ -12,7 +12,7 @@ const RefundPolicy = () => {
       </section>
       <section className="terms-container">
         <p>
-          This Refund/Cancellation Policy governs the manner in which <b>ONESTEPLINK (OPC) PVT LTD</b> handles refunds and cancellations for products purchased on <b>store.paymaxx.in</b>.
+          This Refund/Cancellation Policy governs the manner in which <b>ONESTEPLINK (OPC) PVT LTD</b> handles refunds and cancellations for products purchased on <b>merch.joincjp.in</b>.
         </p>
         <p>
           Registered Office: Palash Basti, House No451, Palash Basti Road, barsala, Bogipukhuri, Sonitpur, Alisinga, Assam, India, 784112.
