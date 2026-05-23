@@ -1,0 +1,253 @@
+.uimage {
+  border-radius: 100px;
+  margin-right: 10px;
+}
+
+.sidemenu-container {
+  position: fixed;
+  top: 0;
+  left: -100%;
+  width: 75%;
+  height: 100vh;
+  transition: all 0.3s ease;
+  z-index: 20;
+  z-index: 999999;
+  /* When hidden off-canvas, don't let it intercept clicks on desktop/header */
+  pointer-events: none;
+}
+
+@media screen and (min-width: 992px) {
+  .sidemenu-container {
+    width: 300px;
+  }
+}
+
+.sidemenu-container .logo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 50px;
+  margin-bottom: 10px;
+  width: 100%;
+}
+
+.sidemenu-container .logo img {
+  width: 120px;
+}
+
+.sidemenu-container .logo .icon {
+  font-size: 35px;
+  color: #175b2c;
+}
+
+.sidemenu {
+  --w-bg: #f1dec2;
+  --w-bg-light: #fff8ec;
+  --w-gold: #f06718;
+  --w-sand: #175b2c;
+  --w-taupe: #f06718;
+  --w-text: #24150d;
+
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  padding-bottom: 200px;
+  position: relative;
+  background: linear-gradient(180deg, var(--w-bg-light) 0%, var(--w-bg) 100%);
+  padding: 0 20px;
+  overflow-y: auto;
+  box-shadow: 4px 0 18px rgba(83, 47, 22, 0.16);
+}
+
+.cjp-menu-brand {
+  align-items: center;
+  display: flex;
+  gap: 10px;
+  min-width: 0;
+}
+
+.cjp-menu-symbol {
+  align-items: center;
+  background: linear-gradient(180deg, #f06718 0 50%, #175b2c 50% 100%);
+  border: 2px solid #fff8ec;
+  border-radius: 50%;
+  box-shadow: 0 4px 12px rgba(83, 47, 22, 0.18);
+  color: #fff;
+  display: inline-flex;
+  flex-shrink: 0;
+  font-size: 14px;
+  font-weight: 1000;
+  height: 44px;
+  justify-content: center;
+  width: 44px;
+}
+
+.cjp-menu-brand span:last-child {
+  color: #24150d;
+  display: flex;
+  flex-direction: column;
+  font-size: 13px;
+  font-weight: 1000;
+  line-height: 1.12;
+  text-transform: uppercase;
+}
+
+.cjp-menu-brand small {
+  color: #175b2c;
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: 1px;
+  margin-top: 3px;
+}
+
+.sidemenu .close-icon {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  font-size: 35px;
+  color: var(--w-sand);
+}
+
+.sidemenu ul li {
+  margin: 10px 0;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.sidemenu ul li:hover {
+  background: rgba(240, 103, 24, 0.09);
+  transform: translateX(5px);
+}
+
+.sidemenu ul li .menuicon {
+  padding: 6px;
+  font-size: 34px;
+  border-radius: 10px;
+  border: 1px solid rgba(240, 103, 24, 0.35);
+  box-shadow: 0 4px 10px rgba(83, 47, 22, 0.18);
+  background: linear-gradient(135deg, var(--w-sand) 0%, var(--w-taupe) 100%);
+  color: #ffffff !important;
+}
+
+.sidemenu ul li a {
+  color: var(--w-text);
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-decoration: none;
+}
+
+.ul .icon {
+  font-size: 25px;
+}
+
+.sidemenu .logout {
+  color: var(--w-sand);
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.sidemenu .logout .icon {
+  margin-right: 10px;
+  font-size: 30px;
+  color: var(--w-sand);
+}
+
+.sidemenu .logout:hover {
+  color: var(--w-taupe);
+}
+
+.sidemenu-img {
+  width: 80px;
+  height: 80px;
+  border-radius: 100px;
+  object-fit: cover;
+  border: 3px solid var(--w-taupe);
+  display: block;
+  margin: 0 auto;
+}
+
+.sidemenu-container.active {
+  left: 0;
+  pointer-events: auto;
+}
+
+.sidemenu-action-btn a {
+  color: var(--w-text);
+  text-decoration: underline !important;
+  margin-top: 40px !important;
+}
+
+/* USER IMAGE  */
+.user {
+  color: var(--w-text);
+  position: relative;
+}
+
+.user span {
+  font-size: 14px;
+}
+
+.user .icon {
+  color: var(--w-sand);
+  font-size: 50px;
+  margin-right: 10px;
+}
+
+.user .pencil {
+  font-size: 14px;
+  color: var(--w-taupe);
+  position: absolute;
+  top: 0;
+  left: 45px;
+}
+
+.signin {
+  background: linear-gradient(135deg, var(--w-sand) 0%, var(--w-taupe) 100%);
+  color: #ffffff;
+  width: 100%;
+  padding: 14px;
+  outline: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  box-shadow: 0 4px 12px rgba(83, 47, 22, 0.22);
+  transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+  cursor: pointer;
+}
+
+.signin:hover {
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 8px 20px rgba(83, 47, 22, 0.3);
+  background: linear-gradient(135deg, #c94d0d 0%, var(--w-sand) 100%);
+}
+
+/* Theme separator */
+.theme-divider {
+  width: 100%;
+  height: 1px;
+  background-color: rgba(83, 47, 22, 0.18);
+  margin: 25px 0;
+  position: relative;
+}
+
+.theme-divider::before {
+  content: 'CJP';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #f06718;
+  font-size: 11px;
+  font-weight: 1000;
+  padding: 0 10px;
+  line-height: 1;
+}

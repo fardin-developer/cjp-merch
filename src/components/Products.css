@@ -1,0 +1,308 @@
+/* CJP apparel product grid */
+
+.ecom-products-container {
+  background: #f6eddf;
+  box-sizing: border-box;
+  max-width: 100vw;
+  overflow-x: hidden;
+  padding: 58px 60px 86px;
+  width: 100%;
+}
+
+.ecom-header {
+  margin: 0 auto 34px;
+  max-width: 760px;
+  text-align: center;
+}
+
+.ecom-title-wrap {
+  align-items: center;
+  display: inline-flex;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.ecom-title-icon {
+  color: #f06718;
+  font-size: 34px !important;
+}
+
+.ecom-title {
+  color: #24150d;
+  font-size: clamp(28px, 4vw, 42px);
+  font-weight: 1000;
+  letter-spacing: 0;
+  line-height: 1.06;
+  margin: 0;
+  text-transform: uppercase;
+}
+
+.ecom-subtitle {
+  color: #5f4634;
+  font-size: 15px;
+  font-weight: 700;
+  margin: 6px 0 18px;
+}
+
+.ecom-divider {
+  background: linear-gradient(90deg, #f06718, #fff6e8, #175b2c);
+  border-radius: 999px;
+  height: 4px;
+  margin: 0 auto;
+  width: 140px;
+}
+
+.ecom-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 34px;
+}
+
+.ecom-filter-btn {
+  background: #fff8ec;
+  border: 1px solid rgba(83, 47, 22, 0.18);
+  border-radius: 999px;
+  color: #4a3525;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 900;
+  letter-spacing: 0.3px;
+  padding: 9px 19px;
+  transition: background 0.22s ease, border-color 0.22s ease, color 0.22s ease, transform 0.22s ease;
+}
+
+.ecom-filter-btn:hover,
+.ecom-filter-btn.active {
+  background: #175b2c;
+  border-color: #175b2c;
+  color: #fff;
+  transform: translateY(-1px);
+}
+
+.ecom-grid {
+  display: grid;
+  gap: 24px;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+}
+
+.ecom-card {
+  background: #fff8ec;
+  border: 1px solid rgba(83, 47, 22, 0.14);
+  border-radius: 8px;
+  box-shadow: 0 12px 34px rgba(83, 47, 22, 0.08);
+  cursor: pointer;
+  overflow: hidden;
+  position: relative;
+  transition: transform 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease;
+}
+
+.ecom-card:hover {
+  border-color: rgba(240, 103, 24, 0.55);
+  box-shadow: 0 24px 44px rgba(83, 47, 22, 0.15);
+  transform: translateY(-7px);
+}
+
+.ecom-badge {
+  align-items: center;
+  background: rgba(23, 91, 44, 0.94);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 999px;
+  color: #fff;
+  display: flex;
+  font-size: 11px;
+  font-weight: 900;
+  gap: 4px;
+  left: 14px;
+  letter-spacing: 0.35px;
+  padding: 6px 12px;
+  position: absolute;
+  top: 14px;
+  z-index: 5;
+}
+
+.ecom-badge.digital {
+  background: rgba(240, 103, 24, 0.95);
+}
+
+.ecom-card-img-wrap {
+  aspect-ratio: 4 / 3;
+  background:
+    linear-gradient(90deg, rgba(240, 103, 24, 0.09) 1px, transparent 1px),
+    linear-gradient(180deg, rgba(23, 91, 44, 0.08) 1px, transparent 1px),
+    #ead7bb;
+  background-size: 28px 28px, 28px 28px, auto;
+  overflow: hidden;
+  position: relative;
+  width: 100%;
+}
+
+.ecom-card-img {
+  display: block;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+  width: 100%;
+}
+
+.ecom-card:hover .ecom-card-img {
+  transform: scale(1.045);
+}
+
+.ecom-img-overlay {
+  background: linear-gradient(to bottom, transparent 45%, rgba(32, 20, 13, 0.18) 100%);
+  inset: 0;
+  pointer-events: none;
+  position: absolute;
+}
+
+.ecom-card-body {
+  padding: 18px 18px 20px;
+}
+
+.ecom-category {
+  background: rgba(240, 103, 24, 0.11);
+  border: 1px solid rgba(240, 103, 24, 0.18);
+  border-radius: 999px;
+  color: #c94d0d;
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 1000;
+  letter-spacing: 0.8px;
+  margin-bottom: 11px;
+  padding: 4px 10px;
+  text-transform: uppercase;
+}
+
+.ecom-name {
+  color: #24150d;
+  display: -webkit-box;
+  font-size: 17px;
+  font-weight: 900;
+  line-clamp: 2;
+  line-height: 1.35;
+  margin: 0 0 7px;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+.ecom-publisher {
+  color: #6d5140;
+  font-size: 13px;
+  font-weight: 600;
+  margin: 0 0 16px;
+}
+
+.ecom-shop-btn {
+  background: #20140d;
+  border: none;
+  border-radius: 8px;
+  color: #fff8ec;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 900;
+  letter-spacing: 0.5px;
+  padding: 12px 0;
+  transition: background 0.24s ease, transform 0.24s ease;
+  width: 100%;
+}
+
+.ecom-shop-btn:hover {
+  background: #f06718;
+  transform: translateY(-2px);
+}
+
+.ecom-skeleton {
+  pointer-events: none;
+}
+
+.skeleton-img,
+.skeleton-line {
+  animation: shimmer 1.4s infinite;
+  background: linear-gradient(90deg, #ead7bb 25%, #fff8ec 50%, #ead7bb 75%);
+  background-size: 200% 100%;
+}
+
+.skeleton-line {
+  border-radius: 7px;
+  height: 14px;
+  margin-bottom: 10px;
+}
+
+.skeleton-line.short {
+  width: 40%;
+}
+
+.skeleton-line.long {
+  width: 100%;
+}
+
+.skeleton-line.medium {
+  width: 65%;
+}
+
+@keyframes shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+.ecom-empty {
+  color: #6d5140;
+  grid-column: 1 / -1;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.ecom-empty p {
+  font-size: 16px;
+  font-weight: 700;
+  margin-top: 14px;
+}
+
+@media screen and (max-width: 900px) {
+  .ecom-products-container {
+    padding: 42px 24px 70px;
+  }
+
+  .ecom-grid {
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 20px;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .ecom-products-container {
+    padding: 36px 14px 58px;
+  }
+
+  .ecom-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+  }
+
+  .ecom-card-body {
+    padding: 13px;
+  }
+
+  .ecom-name {
+    font-size: 13px;
+  }
+
+  .ecom-publisher {
+    font-size: 11px;
+    margin-bottom: 12px;
+  }
+
+  .ecom-shop-btn {
+    font-size: 11px;
+    padding: 10px 0;
+  }
+}
+
+@media screen and (max-width: 380px) {
+  .ecom-grid {
+    grid-template-columns: 1fr;
+  }
+}
